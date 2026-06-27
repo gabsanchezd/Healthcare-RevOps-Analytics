@@ -1,0 +1,47 @@
+[
+  {
+    "payer_id":"PAY001",
+    "payer_name":"Aetna",
+    "payer_type":"Commercial"
+  },
+  {
+    "payer_id":"PAY002",
+    "payer_name":"UnitedHealthcare",
+    "payer_type":"Commercial"
+  },
+  {
+    "payer_id":"PAY003",
+    "payer_name":"Blue Cross Blue Shield",
+    "payer_type":"Commercial"
+  },
+  {
+    "payer_id":"PAY004",
+    "payer_name":"Medicare",
+    "payer_type":"Government"
+  },
+  {
+    "payer_id":"PAY005",
+    "payer_name":"Medicaid",
+    "payer_type":"Government"
+  },
+  {
+    "payer_id":"PAY006",
+    "payer_name":"Workers Comp",
+    "payer_type":"Workers Comp"
+  },
+  {
+    "payer_id":"PAY007",
+    "payer_name":"No Fault",
+    "payer_type":"No Fault"
+  },
+  {
+    "payer_id":"PAY008",
+    "payer_name":"Cigna",
+    "payer_type":"Commercial"
+  },
+  {
+    "payer_id":"PAY009",
+    "payer_name":"Anthem",
+    "payer_type":"Commercial"
+  }
+]

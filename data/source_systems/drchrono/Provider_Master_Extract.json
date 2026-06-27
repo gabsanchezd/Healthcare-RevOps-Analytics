@@ -1,0 +1,250 @@
+[
+  {
+    "provider_id":"PRV001",
+    "provider_name":"David Anderson",
+    "specialty":"Sports Medicine",
+    "clinic_id":"CLN001",
+    "npi":null,
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV002",
+    "provider_name":"Joshua Williams",
+    "specialty":"Orthopedics",
+    "clinic_id":"CLN002",
+    "npi":"6112023819",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV003",
+    "provider_name":"Emily Li",
+    "specialty":"Sports Medicine",
+    "clinic_id":"CLN006",
+    "npi":"1924574609",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV004",
+    "provider_name":"Sarah Dean",
+    "specialty":"Physical Medicine",
+    "clinic_id":"CLN004",
+    "npi":null,
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV005",
+    "provider_name":"Mary Jones",
+    "specialty":"Orthopedics",
+    "clinic_id":"CLN002",
+    "npi":"7051123843",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV006",
+    "provider_name":"Jessica Skinner",
+    "specialty":"Physical Medicine",
+    "clinic_id":"CLN002",
+    "npi":"1696083929",
+    "active_flag":false
+  },
+  {
+    "provider_id":"PRV007",
+    "provider_name":"Jessica Ramirez",
+    "specialty":"Orthopedics",
+    "clinic_id":"CLN004",
+    "npi":"3479166289",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV008",
+    "provider_name":"Edward Santos",
+    "specialty":"Orthopedics",
+    "clinic_id":"CLN006",
+    "npi":"7518039730",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV009",
+    "provider_name":"Daniel Hernandez",
+    "specialty":"Orthopedics",
+    "clinic_id":"CLN002",
+    "npi":"7377720156",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV010",
+    "provider_name":"Andrew Figueroa",
+    "specialty":"Pain Management",
+    "clinic_id":"CLN001",
+    "npi":"4523874308",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV011",
+    "provider_name":"Todd Mccormick",
+    "specialty":"Spine Surgery",
+    "clinic_id":"CLN005",
+    "npi":"1801684446",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV012",
+    "provider_name":"Abigail Baker",
+    "specialty":"Sports Medicine",
+    "clinic_id":"CLN004",
+    "npi":"6373611755",
+    "active_flag":false
+  },
+  {
+    "provider_id":"PRV013",
+    "provider_name":"Sarah Bush",
+    "specialty":"Pain Management",
+    "clinic_id":"CLN005",
+    "npi":"1036314033",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV014",
+    "provider_name":"Daniel Bowers",
+    "specialty":"Physical Medicine",
+    "clinic_id":"CLN002",
+    "npi":"7874240157",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV015",
+    "provider_name":"Tammy Reed",
+    "specialty":"Sports Medicine",
+    "clinic_id":"CLN002",
+    "npi":"9251423376",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV016",
+    "provider_name":"Pedro Noble",
+    "specialty":"Orthopedics",
+    "clinic_id":"CLN001",
+    "npi":"6062270964",
+    "active_flag":false
+  },
+  {
+    "provider_id":"PRV017",
+    "provider_name":"Eddie Rangel",
+    "specialty":"Sports Medicine",
+    "clinic_id":"CLN003",
+    "npi":"3065905141",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV018",
+    "provider_name":"Jeffrey Perez",
+    "specialty":"Orthopedics",
+    "clinic_id":"CLN006",
+    "npi":"1039845528",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV019",
+    "provider_name":"Meghan Barry",
+    "specialty":"Physical Medicine",
+    "clinic_id":"CLN006",
+    "npi":"0878425221",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV020",
+    "provider_name":"Deanna Sanders",
+    "specialty":"Orthopedics",
+    "clinic_id":"CLN004",
+    "npi":"0342817412",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV021",
+    "provider_name":"Jenna Foster",
+    "specialty":"Sports Medicine",
+    "clinic_id":"CLN003",
+    "npi":"2531640349",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV022",
+    "provider_name":"Eric Bell",
+    "specialty":"Orthopedics",
+    "clinic_id":"CLN001",
+    "npi":"7091140459",
+    "active_flag":false
+  },
+  {
+    "provider_id":"PRV023",
+    "provider_name":"Anthony Dawson",
+    "specialty":"Spine Surgery",
+    "clinic_id":"CLN001",
+    "npi":"0239874462",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV024",
+    "provider_name":"Michael Lowe",
+    "specialty":"Orthopedics",
+    "clinic_id":"CLN006",
+    "npi":"9839068509",
+    "active_flag":false
+  },
+  {
+    "provider_id":"PRV025",
+    "provider_name":"Chad Mckee",
+    "specialty":"Orthopedics",
+    "clinic_id":"CLN003",
+    "npi":"9568110929",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV026",
+    "provider_name":"Roberto Lee",
+    "specialty":"Sports Medicine",
+    "clinic_id":"CLN005",
+    "npi":"5533371907",
+    "active_flag":false
+  },
+  {
+    "provider_id":"PRV027",
+    "provider_name":"Janet Graves",
+    "specialty":"Spine Surgery",
+    "clinic_id":"CLN002",
+    "npi":"8739332128",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV028",
+    "provider_name":"Roger Castillo",
+    "specialty":"Physical Medicine",
+    "clinic_id":"CLN004",
+    "npi":"3408785283",
+    "active_flag":true
+  },
+  {
+    "provider_id":"PRV029",
+    "provider_name":"David Hopkins",
+    "specialty":"Pain Management",
+    "clinic_id":"CLN002",
+    "npi":"3737123104",
+    "active_flag":false
+  },
+  {
+    "provider_id":"PRV030",
+    "provider_name":"Catherine Brown",
+    "specialty":"Physical Medicine",
+    "clinic_id":"CLN001",
+    "npi":"1116472036",
+    "active_flag":false
+  },
+  {
+    "provider_id":"PRV031",
+    "provider_name":"Pamela Castaneda",
+    "specialty":"Physical Medicine",
+    "clinic_id":"CLN003",
+    "npi":"9916771302",
+    "active_flag":true
+  }
+]

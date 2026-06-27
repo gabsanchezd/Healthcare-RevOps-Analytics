@@ -1,0 +1,32 @@
+[
+  {
+    "clinic_id":"CLN001",
+    "clinic_name":"Downtown Medical Center",
+    "city":"New York"
+  },
+  {
+    "clinic_id":"CLN002",
+    "clinic_name":"Westside Specialty Clinic",
+    "city":"Brooklyn"
+  },
+  {
+    "clinic_id":"CLN003",
+    "clinic_name":"North Medical Group",
+    "city":"Queens"
+  },
+  {
+    "clinic_id":"CLN004",
+    "clinic_name":"Long Island Spine Center",
+    "city":"Ronkonkoma"
+  },
+  {
+    "clinic_id":"CLN005",
+    "clinic_name":"Metro Pain Institute",
+    "city":"Bronx"
+  },
+  {
+    "clinic_id":"CLN006",
+    "clinic_name":"Hudson Specialty Care",
+    "city":"White Plains"
+  }
+]
