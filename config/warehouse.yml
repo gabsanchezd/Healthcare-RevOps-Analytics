@@ -17,8 +17,8 @@ paths:
 # dim_calendar is generated, not loaded from a file. This range MUST
 # cover the earliest and latest dates that appear in any fact table.
 calendar:
-  start_date: "2022-01-01"
-  end_date: "2025-12-31"
+  start_date: "2021-01-01"
+  end_date: "2027-12-31"
   # Fiscal year start month (1 = January). Many healthcare orgs use a
   # calendar fiscal year; change to 7 for a July start, etc.
   fiscal_year_start_month: 1
