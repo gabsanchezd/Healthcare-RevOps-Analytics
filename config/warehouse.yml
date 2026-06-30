@@ -1,0 +1,28 @@
+# =====================================================================
+# warehouse.yml
+# Configuration for the warehouse build step (Phase 4).
+# Keeping paths and parameters here (not hardcoded in Python) is an
+# enterprise habit: the same code runs in dev/test/prod by swapping config.
+# =====================================================================
+
+paths:
+  # Where build_warehouse.py writes the SQLite database file.
+  database: "data/warehouse/rcm_warehouse.db"
+  # Folder containing the ordered DDL scripts.
+  ddl_dir: "sql/ddl"
+  # Cleaned CSVs from Phase 3 (used by the LOADERS in Phase 4.1+, not by
+  # the schema build itself).
+  processed_dir: "data/processed"
+
+# dim_calendar is generated, not loaded from a file. This range MUST
+# cover the earliest and latest dates that appear in any fact table.
+calendar:
+  start_date: "2022-01-01"
+  end_date: "2025-12-31"
+  # Fiscal year start month (1 = January). Many healthcare orgs use a
+  # calendar fiscal year; change to 7 for a July start, etc.
+  fiscal_year_start_month: 1
+
+logging:
+  level: "INFO"
+  file: "logs/build_warehouse.log"
