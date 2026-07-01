@@ -5,3 +5,6 @@ __pycache__/
 *.db
 *.sqlite
 .DS_Store
+data/errors/
+data/processed/
+logs/
