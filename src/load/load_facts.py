@@ -229,7 +229,7 @@ def load_fact_idr(conn, processed_dir, km):
         "determination_days": num(col(df, "determination_days")),
         "idr_status": col(df, "idr_status"),
         "idr_type": col(df, "idr_type"),
-        "win_flag": flag(col(df, "idr_status"), lambda v: v.lower() == "won"),
+        "win_flag": flag(col(df, "idr_status"), lambda v: v.lower() == "idr won"),
     })
     write_fact(conn, "fact_idr", out)
 

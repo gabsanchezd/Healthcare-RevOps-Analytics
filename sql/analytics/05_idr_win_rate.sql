@@ -13,12 +13,19 @@
 -- =====================================================================
 
 -- QUERY A | Overall IDR performance (the headline).
+-- Win rate is computed on DECIDED cases only (Won + Lost). Cases still in
+-- Negotiation/Pending are excluded, since counting unfinished disputes as
+-- "not won" would understate true performance.
 SELECT
-    COUNT(*)                                        AS idr_cases,
-    SUM(win_flag)                                   AS cases_won,
-    ROUND(100.0 * SUM(win_flag) / COUNT(*), 1)      AS win_rate_pct,
-    ROUND(SUM(additional_collected), 2)             AS additional_reimbursement,
-    ROUND(AVG(determination_days), 1)               AS avg_determination_days
+    COUNT(*)                                           AS total_cases,
+    SUM(CASE WHEN idr_status IN ('Idr Won','Idr Lost')
+             THEN 1 ELSE 0 END)                        AS decided_cases,
+    SUM(win_flag)                                      AS cases_won,
+    ROUND(100.0 * SUM(win_flag)
+          / NULLIF(SUM(CASE WHEN idr_status IN ('Idr Won','Idr Lost')
+                            THEN 1 ELSE 0 END), 0), 1) AS win_rate_decided_pct,
+    ROUND(SUM(additional_collected), 2)                AS additional_reimbursement,
+    ROUND(AVG(determination_days), 1)                  AS avg_determination_days
 FROM fact_idr;
 
 
